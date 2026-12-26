@@ -5,7 +5,7 @@ $$\mathbf{\color{#587074}\text{Platform I'm the most active on: }}$$
 
 <br>
 
-$$\mathbf{\color{#587074}\text{· · ─ ·ʚ To contact me ɞ· ─ · ·}}$$
+$$\mathbf{\color{#DC9CA5}\text{· · ─ ·ʚ To contact me ɞ· ─ · ·}}$$
 
 $$\mathbf{\color{#587074}\text{Email:}}$$
 **luxinecontact@gmail.com**
